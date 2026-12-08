@@ -1,0 +1,27 @@
+html, body{
+    height: 100%;
+    margin: 0;
+}
+body{
+display: flex;
+flex-direction: column;
+}
+main{
+    flex: 1;
+}
+aside{
+    display: flex;
+    flex-direction: row;
+    background-color: gray;
+    width: auto;
+    height: auto;
+    position: fixed;
+}
+aside, p{
+    margin: 0.5em;
+}
+footer{
+background:#333;
+color: white;
+padding: 20px;
+}

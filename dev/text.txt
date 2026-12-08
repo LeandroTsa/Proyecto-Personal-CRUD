@@ -1,0 +1,26 @@
+
+    <table class="datatable">
+<thead>
+    <tr>
+    <th> Nombre: </th>
+    <th> Correo: </th>
+    <th> Fecha de creacion: </th>
+    </tr>
+</thead>
+<tbody>
+    <script>
+    $(document).ready(function(){
+
+    new DataTable('.datatable',{
+        ajax:'./scripts/user_scr.php',
+        columns: [
+            {data: 'nombre'},
+            {data: 'correo'},
+            {data: 'fecha_creacion'} 
+        ]
+    });
+    });
+    </script>
+
+</tbody>
+</table>
